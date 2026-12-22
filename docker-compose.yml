@@ -1,0 +1,17 @@
+services:
+  proxy-earnings:
+    build: .
+    container_name: proxy-earnings
+    restart: unless-stopped
+    env_file:
+      - .env
+    ports:
+      - "8787:8787"
+    volumes:
+      - ./data:/data
+    mem_limit: 128m
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
