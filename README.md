@@ -57,3 +57,9 @@ Keep `.env` out of version control and protect public exposure behind a reverse 
 ## More Self-Hosted / Developer Tools
 
 Looking for lightweight REST APIs for Markdown extraction, PDFs, QR/images, RSS/sitemaps, email/SSL checks, and SEO audits? Check out [rapidapi-utilities-python](https://github.com/michaelmcbryar-creator/rapidapi-utilities-python).
+
+## Turnkey Multi-Node Starter Kit
+
+Want to spin up **Honeygain, Traffmonetizer, EarnApp, Grass Desktop (noVNC), and this dashboard together** from one `.env` file and one `docker compose` command?
+
+- [Get the DePIN Node & Earnings Dashboard Docker Starter Kit on Gumroad](https://mcbryar0.gumroad.com/l/depin-docker-kit) ($5 — includes Compose `profiles`, memory limits, `10m x 3` log rotation, and setup/troubleshooting guide).
