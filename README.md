@@ -62,4 +62,5 @@ Looking for lightweight REST APIs for Markdown extraction, PDFs, QR/images, RSS/
 
 Want to spin up **Honeygain, Traffmonetizer, EarnApp, Grass Desktop (noVNC), and this dashboard together** from one `.env` file and one `docker compose` command?
 
-- [Get the DePIN Node & Earnings Dashboard Docker Starter Kit on Gumroad](https://mcbryar0.gumroad.com/l/depin-docker-kit) ($5 — includes Compose `profiles`, memory limits, `10m x 3` log rotation, and setup/troubleshooting guide).
+- [Get the Starter Kit on Ko-fi](https://ko-fi.com/s/b3ef5076fd) ($5, pay-what-you-want)
+- [Get the Starter Kit on Gumroad](https://mcbryar0.gumroad.com/l/depin-docker-kit) ($5 — includes Compose `profiles`, memory limits, `10m x 3` log rotation, and setup/troubleshooting guide)
